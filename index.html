@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>RouteX Immigration</title>
+
+        <!-- Bootstrap CSS -->
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+
+    <body class="bg-light" style="font-family: 'Poppins', sans-serif;">
+
+        <!-- Navigation -->
+        <nav class="bg-gray-100 px-5 py-3">
+            <div class="container mx-auto flex items-center justify-between">
+                <!-- Brand -->
+                <h3 class="flex items-center font-bold" style="color: #07944e;">
+                    RouteX
+                </h3>
+
+
+
+                <!-- Mobile Toggle -->
+                <button
+                    class="lg:hidden p-2 rounded-md text-green-600 focus:outline-none focus:ring-2 focus:ring-green-500"
+                    id="menu-toggle">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+
+                <!-- Nav Links -->
+                <div class="hidden lg:flex space-x-6 font-semibold" id="menu">
+                    <!-- Dropdown -->
+                    <div class="relative group">
+                        <button class="text-green-600">HOME</button>
+                        <div class="absolute left-0 mt-2 hidden group-hover:block bg-white shadow-md rounded-md">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Sub Home 1</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Sub Home 2</a>
+                        </div>
+                    </div>
+
+                    <div class="relative group">
+                        <button class="text-green-600">ABOUT US</button>
+                        <div class="absolute left-0 mt-2 hidden group-hover:block bg-white shadow-md rounded-md">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Sub About 1</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Sub About 2</a>
+                        </div>
+                    </div>
+
+                    <div class="relative group">
+                        <button class="text-green-600">SERVICES</button>
+                        <div class="absolute left-0 mt-2 hidden group-hover:block bg-white shadow-md rounded-md">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Service 1</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Service 2</a>
+                        </div>
+                    </div>
+
+                  
+
+                    <div class="relative group">
+                        <button class="text-green-600">CONTACT</button>
+                        <div class="absolute left-0 mt-2 hidden group-hover:block bg-white shadow-md rounded-md">
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Contact 1</a>
+                            <a href="#" class="block px-4 py-2 hover:bg-gray-100">Contact 2</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Dropdown -->
+            <div class="lg:hidden hidden flex-col space-y-2 mt-3 font-semibold" id="mobile-menu">
+                <a href="#" class="text-green-600">HOME</a>
+                <a href="#" class="text-green-600">ABOUT US</a>
+                <a href="#" class="text-green-600">SERVICES</a>
+                <a href="#" class="text-green-600">CONTACT</a>
+            </div>
+        </nav>
+
+        <!-- <script> -->
+        <!-- // Toggle for mobile menu
+            document.getElementById("menu-toggle").addEventListener("click", function () {
+                document.getElementById("mobile-menu").classList.toggle("hidden");
+            });
+        </script> -->
+
+       <!-- Main Content -->
+<!-- Main Content -->
+<div class="flex flex-col md:flex-row bg-emerald-900 rounded-tl-3xl p-8 md:p-20 gap-8 min-h-[600px]">
+  <!-- Left Side Content -->
+  <div class="flex flex-col justify-center text-white max-w-xl">
+    <h1 class="text-6xl md:text-7xl font-extrabold leading-tight mb-8">
+      Visa Made Easy <br />
+      Dreams Made <br />
+      Possible
+    </h1>
+    <div class="flex items-center space-x-6">
+      <button class="px-8 py-3 border border-white rounded-full font-semibold text-lg hover:bg-white hover:text-emerald-900 transition">
+        Read More →
+      </button>
+      <button class="flex items-center space-x-2 bg-emerald-800 bg-opacity-50 hover:bg-opacity-75 rounded-full px-5 py-3 text-lg">
+        
+        
+        <span>Watch Our Videos</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Right Side Image -->
+  <div class="flex-1 flex items-center justify-center">
+    
+
+
+    <img src="./images/pexels-tima-miroshnichenko-7010140.jpg" 
+         alt="Eiffel Tower" 
+         class="w-80 md:w-[28rem] h-auto" />
+  </div>
+</div>
+
+
+
+
+
+       
+        <!-- Services Cards -->
+        <div class="flex flex-col md:flex-row justify-center gap-8 p-8 bg-[#F5F7F3]">
+            <!-- Card 1 -->
+            <div class="flex flex-col gap-6 border border-gray-200 rounded-xl p-8 max-w-sm bg-white">
+                <div class="bg-[#93CD03] w-16 h-16 rounded-full flex items-center justify-center">
+                    <!-- Food and Wine Tours Icon -->
+                    <i class="fa-solid fa-utensils" style="color: white;"></i>
+                </div>
+                <div>
+                    <h3 class="text-green-600 font-semibold text-lg mb-2" style="color: #07944e;">Food and Wine Tours
+                    </h3>
+                    <p class="text-gray-600 text-sm">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos impedit odio, corrupti
+                        aspernatur eius vero temporibus labore architecto qui
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="flex flex-col gap-6 border border-gray-200 rounded-xl p-8 max-w-sm bg-white">
+                <div class="bg-[#93CD03] w-16 h-16 rounded-full flex items-center justify-center">
+                    <!-- Travel Opportunities Icon -->
+                    <i class="fa-solid fa-globe" style="color: white;"></i>
+                </div>
+                <div>
+                    <h3 class="text-green-900 font-semibold text-lg mb-2" style="color: #07944e;">Travel Opportunities
+                    </h3>
+                    <p class="text-gray-600 text-sm">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos impedit odio, corrupti
+                        aspernatur eius vero temporibus labore architecto qui
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="flex flex-col gap-6 border border-gray-200 rounded-xl p-8 max-w-sm bg-white">
+                <div class="bg-[#93CD03] w-16 h-16 rounded-full flex items-center justify-center">
+                    <!-- Solo Travel Planning Icon -->
+                    <i class="fa-solid fa-globe" style="color: white;"></i>
+                </div>
+                <div>
+                    <h3 class="text-green-900 font-semibold text-lg mb-2" style="color: #07944e;">Solo Travel Planning
+                    </h3>
+                    <p class="text-gray-600 text-sm">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos impedit odio, corrupti
+                        aspernatur eius vero temporibus labore architecto qui
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- WHY CHOOSE US Section -->
+        <section class="bg-[#f1f6ec] px-10 py-12 rounded-xl max-w-[1330px] m-auto">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Left Side Content -->
+                <div class="flex flex-col justify-between max-w-[40rem]">
+                    <div>
+                        <p class="flex items-center gap-2 text-green-900 uppercase text-sm mb-2">
+
+                            WHY CHOOSE US 
+                        </p>
+                        <h2 class="text-5xl font-extrabold tracking-wide max-w-xl">
+                            Where Wanderlust Meets <br />
+                            <span class="text-green-900">Dream Destinations</span>
+                        </h2>
+                        <p class="text-gray-600 mt-6 max-w-xl">
+                            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos impedit odio, corrupti
+                            aspernatur eius vero temporibus labore architecto qui
+                            Et purus duis sollicitudin dignissim habitant. Egestas nulla quis venenatis cras sed eu
+                            massa.
+                        </p>
+                    </div>
+
+                    <!-- Mini Cards -->
+                    <div class="flex gap-6 mt-12">
+                        <!-- Card 1 -->
+                        <div class="p-6 rounded-2xl border border-gray-300 flex-1">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="bg-lime-500 p-4 rounded-full text-white">
+                                    <i class="fa-solid fa-passport"></i>
+                                </div>
+                                <h3 class="text-green-900 font-semibold text-lg">Passport Plus</h3>
+                            </div>
+                            <ul class="space-y-2 text-gray-500">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor"
+                                        stroke-width="2" viewBox="0 0 24 24">
+                                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    Beyond Border Immigration
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor"
+                                        stroke-width="2" viewBox="0 0 24 24">
+                                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    Worldwide Visa Assistance
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="p-6 rounded-2xl border border-gray-300 flex-1">
+                            <div class="flex items-center gap-4 mb-4">
+                                <div class="bg-lime-500 p-4 rounded-full text-white">
+                                    <i class="fa-solid fa-earth-asia"></i>
+                                </div>
+                                <h3 class="text-green-900 font-semibold text-lg">Global <br> Entry</h3>
+                            </div>
+                            <ul class="space-y-2 text-gray-500">
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor"
+                                        stroke-width="2" viewBox="0 0 24 24">
+                                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    GlobeTrot Visa <br> Services
+                                </li>
+                                <li class="flex items-center gap-2">
+                                    <svg class="w-5 h-5 text-lime-400" fill="none" stroke="currentColor"
+                                        stroke-width="2" viewBox="0 0 24 24">
+                                        <path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" />
+                                    </svg>
+                                    Infinity Visa <br> Solutions
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Buttons -->
+                    <div class="flex items-center gap-12 mt-12">
+                        <button
+                            class="text-green-900 flex items-center gap-2 font-medium rounded-full border border-lime-500 px-6 py-2 hover:bg-lime-500 hover:text-white transition">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" stroke="currentColor"
+                                stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                            </svg>
+                        </button>
+
+
+                    </div>
+                </div>
+
+                <!-- Right Side Image -->
+                <div class="flex justify-center">
+                    <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&auto=format&fit=crop&q=80"
+                        alt="Travel Destination" class="rounded-2xl shadow-lg w-full h-[36rem] object-cover" />
+                </div>
+            </div>
+        </section>
+
+        <!-- AVAILABLE COUNTRIES Section -->
+        <section class="bg-[#EFEFED] py-12 px-6">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center mb-8">
+                <div>
+                    <p
+                        class="text-green-900 uppercase font-semibold mb-2 tracking-wider text-sm flex items-center gap-2">
+                        AVAILABLE COUNTRIES
+                        <span class="inline-block text-green-700 font-extrabold text-xl">~&rarr;</span>
+                    </p>
+                    <h2 class="text-green-900 text-4xl font-bold leading-tight max-w-md">
+                        Urban Escapes City <br /> Hopping Adventures
+                    </h2>
+                </div>
+                <button
+                    class="bg-lime-500 hover:bg-lime-600 text-white font-medium py-3 px-6 rounded-full mt-6 md:mt-0 flex items-center gap-2">
+                    View More
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Countries Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                <!-- Country Cards -->
+                <div
+                    class="bg-[#F9F9F9] rounded-xl p-6 border border-[#E4E0DD] hover:shadow-md transition-shadow cursor-pointer">
+
+                    <!-- Circular image wrapper -->
+                    <div class="w-20 h-20 rounded-full bg-gray-300 border border-lime-400 mx-auto mb-6 overflow-hidden">
+                        <img src="./images/canada.png" alt="" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="text-green-900 font-semibold text-lg mb-4 text-center" style="color: #07944e;">
+                        Canada
+                    </h3>
+
+                    <!-- List -->
+                    <ul class="space-y-2 text-gray-600 text-sm pl-2">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Mistakes To Avoid
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Your Startup
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Knew About Fonts
+                        </li>
+                    </ul>
+                </div>
+
+
+                <!-- Repeat for Bangladesh, Australia, United Kingdom -->
+                <div
+                    class="bg-[#F9F9F9] rounded-xl p-6 border border-[#E4E0DD] hover:shadow-md transition-shadow cursor-pointer">
+
+                    <!-- Circular image wrapper -->
+                    <div class="w-20 h-20 rounded-full bg-gray-300 border border-lime-400 mx-auto mb-6 overflow-hidden">
+                        <img src="./images/bangladesh.png" alt="Bangladesh" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="text-green-900 font-semibold text-lg mb-4 text-center" style="color: #07944e;">
+                        Bangladesh
+                    </h3>
+
+                    <!-- List -->
+                    <ul class="space-y-2 text-gray-600 text-sm pl-2">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Mistakes To Avoid
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Your Startup
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Knew About Fonts
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div
+                    class="bg-[#F9F9F9] rounded-xl p-6 border border-[#E4E0DD] hover:shadow-md transition-shadow cursor-pointer">
+
+                    <!-- Circular image wrapper -->
+                    <div class="w-20 h-20 rounded-full bg-gray-300 border border-lime-400 mx-auto mb-6 overflow-hidden">
+                        <img src="./images/aus.png" alt="Australia" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="text-green-900 font-semibold text-lg mb-4 text-center" style="color: #07944e;">
+                        Australia
+                    </h3>
+
+                    <!-- List -->
+                    <ul class="space-y-2 text-gray-600 text-sm pl-2">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Mistakes To Avoid
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Your Startup
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Knew About Fonts
+                        </li>
+                    </ul>
+                </div>
+
+
+                <div
+                    class="bg-[#F9F9F9] rounded-xl p-6 border border-[#E4E0DD] hover:shadow-md transition-shadow cursor-pointer">
+
+                    <!-- Circular image wrapper -->
+                    <div class="w-20 h-20 rounded-full bg-gray-300 border border-lime-400 mx-auto mb-6 overflow-hidden">
+                        <img src="./images/uk.png" alt="United Kingdom" class="w-full h-full object-cover">
+                    </div>
+
+                    <!-- Title -->
+                    <h3 class="text-green-900 font-semibold text-lg mb-4 text-center" style="color: #07944e;">
+                        United Kingdom
+                    </h3>
+
+                    <!-- List -->
+                    <ul class="space-y-2 text-gray-600 text-sm pl-2">
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Mistakes To Avoid
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Your Startup
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <svg class="w-4 h-4 text-green-900" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                            </svg>
+                            Knew About Fonts
+                        </li>
+                    </ul>
+                </div>
+
+        </section>
+
+
+        <div class="flex gap-6 bg-[#F0F7EE] p-5 rounded-lg">
+            <!-- Left Gray Box -->
+            <div class="bg-gray-300 rounded-2xl flex-1 min-h-[200px] overflow-hidden">
+  <img src="./images/360_F_140274790_R4w3BLN3j6swGdtabZiHbgGWg7fyozI6.jpg" 
+       alt="Grey Fit" 
+       class="w-full h-full object-cover rounded-2xl">
+</div>
+
+
+            <!-- Right content -->
+            <div class="flex-1 flex flex-col gap-6">
+                <!-- White card with icon and text -->
+                <div class="bg-white rounded-2xl flex justify-between items-center p-10 min-h-[220px] relative">
+                    <div class="flex items-start gap-6 max-w-[530px] z-10">
+                       
+                       
+
+                        <!-- Text content -->
+                        <div>
+                            <h3 class="text-xl font-bold text-[#06472F] mb-2">Get our best offers quickly</h3>
+                            <p class="text-gray-600 max-w-md mb-6">
+                                Lorem Ipsum is simply dummy text the printing and typese Lorem Ipsum has been the
+                                industry's standard dummy
+                            </p>
+                            <button
+                                class="border border-[#D8C8C3] rounded-full px-6 py-2 text-[#06472F] flex items-center gap-2 font-semibold hover:bg-[#d3d3d3]">
+                                Contact us
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor" stroke-width="2">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Right white shape polygon -->
+                    <div
+                        class="absolute right-0 top-0 bottom-0 w-36 bg-white clip-path-custom rounded-tr-2xl rounded-br-2xl">
+                    </div>
+                </div>
+
+                <!-- Green stats bar -->
+                <div class="bg-[#7DCF1B] rounded-2xl p-10 flex justify-around text-white font-bold text-3xl">
+                    <div class="text-center">
+                        <div>10k+</div>
+                        <div class="text-base font-normal">Complete project</div>
+                    </div>
+                    <div class="text-center">
+                        <div>20+</div>
+                        <div class="text-base font-normal">Team member</div>
+                    </div>
+                    <div class="text-center">
+                        <div>5k+</div>
+                        <div class="text-base font-normal">Winning award</div>
+                    </div>
+                    <div class="text-center">
+                        <div>100+</div>
+                        <div class="text-base font-normal">Complete project</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="relative bg-white overflow-hidden py-16 px-6 sm:px-12 lg:px-20">
+            <!-- Background pattern -->
+            <svg class="absolute top-0 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-5" width="1024"
+                height="560" fill="none" viewBox="0 0 1024 560" aria-hidden="true">
+                <path stroke="#134E4A" stroke-width="1" d="M1024 560H0V0" opacity="0.05" />
+            </svg>
+
+            <!-- Content -->
+            <div class="max-w-7xl mx-auto text-center">
+                <p
+                    class="text-sm font-semibold text-emerald-900 flex items-center justify-center gap-2 mb-4 uppercase tracking-wide">
+                    <svg class="w-5 h-5 text-emerald-900" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                    </svg>
+                    PROCESS OVERVIEW
+                </p>
+                <h2 class="text-4xl font-extrabold text-emerald-900 max-w-4xl mx-auto mb-16 leading-tight"
+                    style="color: #07944e;">
+                    Unforgettable Getaways <br /> Escaping Routine
+                </h2>
+
+                <!-- Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-10 max-w-5xl mx-auto">
+                    <!-- Card 1 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-md text-left">
+                        <h3 class="text-7xl font-extrabold text-emerald-900 opacity-20 leading-none">
+                            01
+                        </h3>
+                        <h4 class="text-lg font-semibold text-emerald-900 -mt-10 relative z-10" style="color: #07944e;">
+                            Visa Voyage <br> Agency
+                        </h4>
+                        <p class="mt-4 text-emerald-900 text-sm">
+                            Lorem Ipsum is simply dummy text the printing and typeser
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-md text-left">
+                        <h3 class="text-7xl font-extrabold text-emerald-900 opacity-20 leading-none">
+                            02
+                        </h3>
+                        <h4 class="text-lg font-semibold text-emerald-900 -mt-10 relative z-10" style="color: #07944e;">
+                            International Access Visas
+                        </h4>
+                        <p class="mt-4 text-emerald-900 text-sm">
+                            Lorem Ipsum is simply dummy text the printing and typeser
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white rounded-2xl p-8 shadow-md text-left">
+                        <h3 class="text-7xl font-extrabold text-emerald-900 opacity-20 leading-none">
+                            03
+                        </h3>
+                        <h4 class="text-lg font-semibold text-emerald-900 -mt-10 relative z-10" style="color: #07944e;">
+                            Gateway to Global Citizenship
+                        </h4>
+                        <p class="mt-4 text-emerald-900 text-sm">
+                            Lorem Ipsum is simply dummy text the printing and typeser
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="bg-gray-100 p-10">
+            <!-- Heading and navigation -->
+            <div class="flex justify-between items-center mb-8">
+                <h2 class="text-4xl font-extrabold text-green-900 leading-tight max-w-lg" style="color: #07944e;">
+                    Journeys of Discovery <br />
+                    Uncovering Hidden
+                </h2>
+                <div class="flex space-x-4">
+                    <button class="bg-lime-500 text-white rounded-full p-4 shadow-md hover:bg-lime-600 transition">
+                        →
+                    </button>
+                </div>
+            </div>
+
+            <!-- Cards container -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-7xl mx-auto">
+                <!-- Card 1 -->
+                <div class="bg-gray-200 rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-56 bg-gray-300">
+                        <img src="./images/landscape.jpg" alt="" class="w-full h-full object-cover rounded-2xl">
+                    </div>
+                    <div class="bg-gray-50 p-6 space-y-4">
+                        <div class="flex justify-between text-sm text-gray-500 mb-2">
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>October 19, 2022</span>
+                            </span>
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>By admin</span>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-green-900" style="color: #07944e;">
+                            World of Wander Discovering Diverse Landscapes
+                        </h3>
+                        <p class="text-gray-600">
+                            Lorem Ipsum is simply dummy text the
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-200 rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-56 bg-gray-300">
+                        <img src="./images/tranquil-lake-cabin-retreat-serene-escape-still-waters-person-relaxing-porch-enjoying-peaceful-sunset-views-nature-s-beauty-361599808.webp" alt="" class="w-full h-full object-cover rounded-2xl">
+                    </div>
+                    <div class="bg-gray-50 p-6 space-y-4">
+                        <div class="flex justify-between text-sm text-gray-500 mb-2">
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>October 19, 2022</span>
+                            </span>
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>By admin</span>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-green-900" style="color: #07944e;">
+                            Search of Serenity Tranquil Retreats and <br> Escapes
+                        </h3>
+                        <p class="text-gray-600">
+                            Lorem Ipsum is simply dummy text the
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-200 rounded-lg shadow-lg overflow-hidden">
+                    <div class="h-56 bg-gray-300">
+                        <img src="./images/adventure.jpg" alt="" class="w-full h-full object-cover rounded-2xl">
+                    </div>
+                    <div class="bg-gray-50 p-6 space-y-4">
+                        <div class="flex justify-between text-sm text-gray-500 mb-2">
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>October 19, 2022</span>
+                            </span>
+                            <span class="flex items-center space-x-1">
+                                
+                                <span>By admin</span>
+                            </span>
+                        </div>
+                        <h3 class="text-lg font-semibold text-green-900" style="color: #07944e;">
+                            Road to Adventure Embarking on New <br> Horizons
+                        </h3>
+                        <p class="text-gray-600">
+                            Lorem Ipsum is simply dummy text the
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <footer class="bg-[#04422C] text-white">
+            <!-- Top Support Section -->
+            <div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-8 border-b border-gray-700">
+                <!-- Support Item 1 -->
+                <div class="flex items-center gap-4">
+                    
+                    <p class="text-lg font-semibold leading-snug max-w-xs">
+                        Need Any Support For <br> Tour And Visa?
+                    </p>
+                </div>
+
+                <div class="h-14 border-l border-gray-700"></div>
+
+                <!-- Support Item 2 -->
+                <div class="flex items-center gap-4">
+                   
+                    <p class="text-lg font-semibold leading-snug max-w-xs">
+                        Are You Ready For Get <br> Started Travelling?
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Footer Section -->
+            <div class="max-w-7xl mx-auto px-6 py-14 grid md:grid-cols-4 gap-10">
+                <!-- Logo and Description -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        
+                        <h2 class="text-2xl font-bold text-white">RouteX</h2>
+                    </div>
+                    <p class="mb-6 max-w-xs">
+                        Corporate business typically refers to large-scale mansola it enterprises or organizat
+                    </p>
+                    <!-- Social Icons -->
+                    <div class="flex space-x-5 text-[#7bc02a]">
+                        <i class="fa-brands fa-facebook"></i>
+                            
+                        <i class="fa-brands fa-instagram"></i>
+                            
+                        <i class="fa-brands fa-x-twitter"></i>
+                            
+                        <i class="fa-brands fa-linkedin"></i>
+                            
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Services</h3>
+                    <ul class="space-y-4 text-sm">
+                        <li class="flex items-center "><span class="text-[#7bc02a]"></span> Mistakes To Avoid</li>
+                        <li class="flex items-center "><span class="text-[#7bc02a]"></span> Your Startup</li>
+                        <li class="flex items-center "><span class="text-[#7bc02a]"></span> Knew About Fonts</li>
+                        <li class="flex items-center "><span class="text-[#7bc02a]"></span> Knew About Fonts</li>
+                    </ul>
+                </div>
+
+                <!-- Useful Link -->
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Useful Link</h3>
+                    <ul class="space-y-4 text-sm text-[#a9c89c]">
+                        <li class="flex items-center gap-2 hover:text-white cursor-pointer"><span
+                                class="text-[#7bc02a]">></span> Latest News</li>
+                        <li class="flex items-center gap-2 hover:text-white cursor-pointer"><span
+                                class="text-[#7bc02a]">></span> Careers</li>
+                        <li class="flex items-center gap-2 hover:text-white cursor-pointer"><span
+                                class="text-[#7bc02a]">></span> General Inquiries</li>
+                        <li class="flex items-center gap-2 hover:text-white cursor-pointer"><span
+                                class="text-[#7bc02a]">></span> Case Studies</li>
+                    </ul>
+                </div>
+
+                <!-- Subscribe Newsletter -->
+                <div>
+                    <h3 class="font-semibold text-lg mb-6">Subscribe Our Newsletter</h3>
+                    <p class="mb-6 max-w-sm">
+                        Corporate business typically refers to large-scale mansola it.
+                    </p>
+                    <form class="flex items-center gap-2 max-w-sm">
+                        <input type="email" placeholder="Enter Email"
+                            class="flex-grow py-3 px-5  bg-[#121212] text-white placeholder:text-white border-0 outline-none" />
+                        <button type="submit" aria-label="Subscribe"
+                            class="bg-[#7bc02a] rounded-r-full w-14 h-14 flex items-center justify-center hover:bg-[#68af17] transition">
+                            
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </footer>
+
+
+
+
+
+
+
+
+
+    </body>
+
+    </html>
